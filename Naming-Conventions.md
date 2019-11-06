@@ -33,6 +33,8 @@ The S3 bucket structure would be an extension of the Kinesis Firehose naming con
 One thing to consider is that I've read the recommendation to keep the product name out of naming convention. 
 Obviously, we have gone against that 
 
+As Austin has pointed out we want to avoid having needlessly complex buckets. So, we would want to ensure consistency with having a `raw`, `staging`, and `processed` bucket(s).
+
 ```
 |fuzion-registration-local-raw
 |

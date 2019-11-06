@@ -85,11 +85,36 @@ It seems like a common pattern to keep the data lake zones separated. So I see t
 This structure should allow us to create crawlers for each directory. That way each processed table would be able to be queried through Athena independently. 
 Not sure what we would do if we joined a bunch of different tables together? I suppose whichever table would be considered the root. 🤔 
 
+# Lambda Functions
+// TODO:
+
 # Glue 
 
 ## Crawlers
 
-## Job 
+## Jobs
+We have a repo of scripts [fuzion-etl-scripts](http://github.com/klowd/fuzion-etl-scripts). Which has a Circle CI integration that pushes to an S3 bucket. We can then reference those scripts from the Glue Job. 
+
+The folder structure of `fuzion-etl-scripts` should match our S3 folder structure. File naming will use `snake_case`.  
+```
+|src(root)
+|
+|---fuzion-registration-api(API/application)
+|    |
+|    |---attendee(entity)
+|    |    |    relationalize_kinesis.py(pyspark script)
+|    |    |    relationalize_cassandra.py
+|    |
+|    |---option
+|        |    relationalize_kinesis.py
+|        |    relationalize_cassandra.py
+|
+|---exhibitor
+|    |
+|    |---exhibitor
+|        |    relationlize_kinesis.py
+|        |
+```
 
 ### Pyspark 
 

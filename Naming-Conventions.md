@@ -27,7 +27,7 @@ Alternatively if raw/processed was put before the environment we would end up wi
 * fuzion-registration-raw-dev
 * fuzion-registration-raw-local
 
-# S3
+# S3 Buckets and Structure
 
 The S3 bucket structure would be an extension of the Kinesis Firehose naming convention.
 One thing to consider is that I've read the recommendation to keep the product name out of naming convention. 

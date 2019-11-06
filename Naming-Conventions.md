@@ -1,4 +1,4 @@
-# Kinesis Data Streams & Kinesis Data Firehose
+# Kinesis Data Streams(KDS) & Kinesis Data Firehose(KDF)
 
 The Kinesis Firehose could be named `<service>-<environment>-<entity>`
 However, if we end up having multiple accounts for each environment then we would not need to put the environment in the name. 

@@ -1,4 +1,8 @@
-The Kinesis Firehose could be named <service>-<environment>-<entity>
+# Kinesis Data Streams & Kinesis Data Firehose
+
+The Kinesis Firehose could be named `<service>-<environment>-<entity>`
+However, if we end up having multiple accounts for each environment then we would not need to put the environment in the name. 
+
 For exampe: fuzion-registration-local-attendees
 This was chosen to aid in quicker navigation because each environements buckets would be grouped together. For instance the S3 bucket would look like:
 * fuzion-exhibitor-local-processed
@@ -19,7 +23,13 @@ Alternatively if raw/processed was put before the environment we would end up wi
 * fuzion-exhibitor-raw-local
 * fuzion-registration-raw-dev
 * fuzion-registration-raw-local
+
+# S3
+
 The S3 bucket structure would be an extension of the Kinesis Firehose naming convention.
+One thing to consider is that I've read the recommendation to keep the product name out of naming convention. 
+Obviously, we have gone against that 
+
 ```
 |fuzion-registration-local-raw
 |
@@ -67,3 +77,20 @@ It seems like a common pattern to keep the data lake zones separated. So I see t
 |        |    output.snappy.parquet
 |        |
 ```
+
+
+# Glue 
+
+## Crawlers
+
+## Job 
+
+### Pyspark 
+
+[PEP 8 will be used](https://pep8.org/). 
+
+[Article on naming conventions](https://towardsdatascience.com/data-scientists-your-variable-names-are-awful-heres-how-to-fix-them-89053d2855be)
+Key takeaways: 
+* Variable/function names are `lower_case` and `separated_with_underscores`
+* Named constants are in `ALL_CAPITAL_LETTERS`
+* Classes are in `CamelCase`

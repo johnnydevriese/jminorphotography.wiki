@@ -109,7 +109,7 @@ The folder structure of `fuzion-etl-scripts` should match our S3 folder structur
 |        |    relationalize_kinesis.py
 |        |    relationalize_cassandra.py
 |
-|---exhibitor
+|---fuzion-exhibitor-api
 |    |
 |    |---exhibitor
 |        |    relationlize_kinesis.py

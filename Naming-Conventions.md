@@ -82,7 +82,8 @@ It seems like a common pattern to keep the data lake zones separated. So I see t
 |        |    output.snappy.parquet
 |        |
 ```
-
+This structure should allow us to create crawlers for each directory. That way each processed table would be able to be queried through Athena independently. 
+Not sure what we would do if we joined a bunch of different tables together? I suppose whichever table would be considered the root. 🤔 
 
 # Glue 
 
@@ -92,13 +93,15 @@ It seems like a common pattern to keep the data lake zones separated. So I see t
 
 ### Pyspark 
 
-[PEP 8 will be used](https://pep8.org/). 
+[PEP 8 will be used](https://pep8.org/). 💣 
 
 [Article on naming conventions](https://towardsdatascience.com/data-scientists-your-variable-names-are-awful-heres-how-to-fix-them-89053d2855be)
 Key takeaways: 
 * Variable/function names are `lower_case` and `separated_with_underscores`
 * Named constants are in `ALL_CAPITAL_LETTERS`
 * Classes are in `CamelCase`
+
+Another thing to look into/standardize is single quote use vs double quotes. It seems most people use single quotes config type strings and double quotes for print statements. 
 
 # Tags
 Not sure what tags to use. Some things seem reasonable so we could filter down. 

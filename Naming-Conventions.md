@@ -38,7 +38,7 @@ As Austin has pointed out we want to avoid having needlessly complex buckets. So
 ```
 |fuzion-registration-local-raw
 |
-|---attendees
+|---attendee
 |    |
 |    |---2019(year)
 |        |
@@ -50,7 +50,7 @@ As Austin has pointed out we want to avoid having needlessly complex buckets. So
 |                    |    foo.json
 |                    |
 |
-|---options
+|---option
 |    |
 |    |---2019
 |        |

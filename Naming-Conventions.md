@@ -97,3 +97,12 @@ Key takeaways:
 * Variable/function names are `lower_case` and `separated_with_underscores`
 * Named constants are in `ALL_CAPITAL_LETTERS`
 * Classes are in `CamelCase`
+
+# Tags
+Not sure what tags to use. Some things seem reasonable so we could filter down. 
+
+* env : [local/dev/stage/prod]
+* app: [registration/exhibitor/event/abstract/floorplan]
+* entity: [attendee/exhibitor/event]
+* origin: [raw/staging] (s3 bucket origin-for Glue Jobs) 
+* destination: [staging/processed] (s3 bucket destination-for Glue Jobs) 

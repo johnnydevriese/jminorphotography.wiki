@@ -1,4 +1,10 @@
-# Kinesis Data Streams(KDS) & Kinesis Data Firehose(KDF)
+# Overview
+
+Since s3 buckets do not allow underscores, and therefore `camel_case` naming of s3 buckets does not work. With that in mind, I think it seems reasonable to use use `kebab-case` throughout naming for s3 buckets, Glue Jobs, Glue Crawlers, Lambda functions and everything else to keep it consistent across the Data Lake infrastructure. I think using `camel_case` would be great in Pyspark 🐍code though. 
+
+[Article on different case styles.](https://medium.com/better-programming/string-case-styles-camel-pascal-snake-and-kebab-case-981407998841) 
+
+# Kinesis Data Streams(KDS) & Kinesis Data Firehose(KDF) 🚒 
 
 The Kinesis Firehose could be named `<service>-<environment>-<entity>`
 However, if we end up having multiple accounts for each environment then we would not need to put the environment in the name. 
@@ -27,7 +33,7 @@ Alternatively if raw/processed was put before the environment we would end up wi
 * fuzion-registration-raw-dev
 * fuzion-registration-raw-local
 
-# S3 Buckets and Structure
+# S3 Buckets & Structure 
 
 The S3 bucket structure would be an extension of the Kinesis Firehose naming convention.
 One thing to consider is that I've read the recommendation to keep the product name out of naming convention. 
@@ -68,17 +74,17 @@ It seems like a common pattern to keep the data lake zones separated. So I see t
 |
 |---attendee
 |    |
-|    |---attendees-relationalized
+|    |---attendee-relationalized
 |    |    |    output.snappy.parquet 
 |    |    |
 |    |
-|    |---attendees-joined-with-something
+|    |---attendee-joined-with-something
 |        |    output.snappy.parquet
 |        |
 |
 |---option
 |    |
-|    |---options-parsed-or-something
+|    |---option-parsed-or-something
 |        |    output.snappy.parquet
 |        |
 ```
@@ -117,7 +123,7 @@ The folder structure of `fuzion-etl-scripts` should match our S3 folder structur
 |        |
 ```
 
-### Pyspark 
+### Pyspark (Glue Scripts)
 
 [PEP 8 will be used](https://pep8.org/). 💣 
 
@@ -130,7 +136,7 @@ Key takeaways:
 Another thing to look into/standardize is single quote use vs double quotes. It seems most people use single quotes config type strings and double quotes for print statements. 
 
 # Tags
-Not sure what tags to use. Some things seem reasonable so we could filter down. 
+Not sure what tags to use. Some things seem reasonable so we could filter down and reduce visual load (especially if not using multiple accounts for multiple environments. 
 
 * env : [local/dev/stage/prod]
 * app: [registration/exhibitor/event/abstract/floorplan]

@@ -10,7 +10,7 @@ The Kinesis Firehose could be named `<service>-<environment>-<entity>`
 However, if we end up having multiple accounts for each environment then we would not need to put the environment in the name. 
 
 Note: we will be using singular and *not* plurals for entities-(Thx Austin)
-For example, attendee **not** attendee**s**
+For example, attendee **not** attendee**s**. Although this is a pretty contentious issue. I guess we just need to decide which we want to go with...
 
 For example: `fuzion-registration-local-attendee`
 This was chosen to aid in quicker navigation because each environments buckets would be grouped together. For instance the S3 bucket would look like:

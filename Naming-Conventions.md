@@ -1,6 +1,6 @@
 # Overview
 
-Since s3 buckets do not allow underscores, and therefore `camel_case` naming of s3 buckets does not work. With that in mind, I think it seems reasonable to use use `kebab-case` throughout naming for s3 buckets, Glue Jobs, Glue Crawlers, Lambda functions and everything else to keep it consistent across the Data Lake infrastructure. I think using `camel_case` would be great in Pyspark 🐍code though. 
+Since S3 buckets do not allow underscores, and therefore `camel_case` naming of S3 buckets does not work. With that in mind, I think it seems reasonable to use use `kebab-case` throughout naming for S3 buckets, Glue Jobs, Glue Crawlers, Lambda functions and everything else to keep it consistent across the Data Lake infrastructure. I think using `camel_case` would be great in Pyspark 🐍code though. 
 
 [Article on different case styles.](https://medium.com/better-programming/string-case-styles-camel-pascal-snake-and-kebab-case-981407998841) 
 
@@ -14,24 +14,24 @@ For example, attendee **not** attendee**s**
 
 For example: `fuzion-registration-local-attendee`
 This was chosen to aid in quicker navigation because each environments buckets would be grouped together. For instance the S3 bucket would look like:
-* fuzion-exhibitor-local-processed
-* fuzion-exhibitor-local-raw
-* fuzion-registration-local-processed
-* fuzion-registration-local-raw
-* fuzion-exhibitor-dev-processed
-* fuzion-exhibitor-dev-raw
-* fuzion-registration-dev-processed
-* fuzion-registration-dev-raw
+* `fuzion-exhibitor-local-processed`
+* `fuzion-exhibitor-local-raw`
+* `fuzion-registration-local-processed`
+* `fuzion-registration-local-raw`
+* `fuzion-exhibitor-dev-processed`
+* `fuzion-exhibitor-dev-raw`
+* `fuzion-registration-dev-processed`
+* `fuzion-registration-dev-raw`
 
 Alternatively if raw/processed was put before the environment we would end up with:
-* fuzion-exhibitor-processed-dev
-* fuzion-exbhibitor-processed-local
-* fuzion-registration-processed-dev
-* fuzion-registration-processed-local
-* fuzion-exhibitor-raw-dev
-* fuzion-exhibitor-raw-local
-* fuzion-registration-raw-dev
-* fuzion-registration-raw-local
+* `fuzion-exhibitor-processed-dev`
+* `fuzion-exbhibitor-processed-local`
+* `fuzion-registration-processed-dev`
+* `fuzion-registration-processed-local`
+* `fuzion-exhibitor-raw-dev`
+* `fuzion-exhibitor-raw-local`
+* `fuzion-registration-raw-dev`
+* `fuzion-registration-raw-local`
 
 Would be open to any other ideas that would perhaps make this structure simpler or easier to navigate...
 

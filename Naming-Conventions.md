@@ -66,7 +66,7 @@ It seems like a common pattern to keep the data lake zones separated. So I see t
 ```
 |fuzion-registration-local-processed
 |
-|---attendees
+|---attendee
 |    |
 |    |---attendees-relationalized
 |    |    |    output.snappy.parquet 
@@ -76,7 +76,7 @@ It seems like a common pattern to keep the data lake zones separated. So I see t
 |        |    output.snappy.parquet
 |        |
 |
-|---options
+|---option
 |    |
 |    |---options-parsed-or-something
 |        |    output.snappy.parquet
@@ -86,11 +86,12 @@ This structure should allow us to create crawlers for each directory. That way e
 Not sure what we would do if we joined a bunch of different tables together? I suppose whichever table would be considered the root. 🤔 
 
 # Lambda Functions
-// TODO:
+// TODO: Would probably want to continue with the naming convention from KDS/KDF/S3, but this is really up to Ryan.
 
 # Glue 
 
 ## Crawlers
+Note: Crawler names must be unique. So, depending on if the we have different accounts for different environments then we would not have to put it in the name. For example, **local**-attendee-raw could just be attendee-raw.
 
 ## Jobs
 We have a repo of scripts [fuzion-etl-scripts](http://github.com/klowd/fuzion-etl-scripts). Which has a Circle CI integration that pushes to an S3 bucket. We can then reference those scripts from the Glue Job. 
